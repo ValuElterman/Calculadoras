@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="calculadora">
+        <div id="resultado"></div>
+        <div class="botones-contenedor">
+            <button class = "botones" value = "M+" onclick="manejarBoton(this)">M+</button>
+            <button class = "botones" value = "M-" onclick="manejarBoton(this)">M-</button>
+            <button class = "botones" value = "MR" onclick="manejarBoton(this)">MR</button>
+            <button class = "botones" value = "7" onclick="manejarBoton(this)">7</button>
+            <button class = "botones" value = "8" onclick="manejarBoton(this)">8</button>
+            <button class = "botones" value = "9" onclick="manejarBoton(this)">9</button>
+            <button class = "botones" value = "4" onclick="manejarBoton(this)">4</button>
+            <button class = "botones" value = "5" onclick="manejarBoton(this)">5</button>
+            <button class = "botones" value = "6" onclick="manejarBoton(this)">6</button>
+            <button class = "botones" value = "1" onclick="manejarBoton(this)">1</button>
+            <button class = "botones" value = "2" onclick="manejarBoton(this)">2</button>
+            <button class = "botones" value = "3" onclick="manejarBoton(this)">3</button>
+            <button class = "botones" value = "0" onclick="manejarBoton(this)">0</button>
+            <button class = "botones" value = "⌫" onclick="manejarBoton(this)">⌫</button>
+            <div class = "ope">
+            <button class = "botonesO" value = "+" onclick="manejarBoton(this)">+</button>
+            <button class = "botonesO" value = "-" onclick="manejarBoton(this)">-</button>
+            <button class = "botonesO" value = "*" onclick="manejarBoton(this)">*</button>
+            <button class = "botonesO" value = "/" onclick="manejarBoton(this)">/</button>
+            <button class = "botonesI" value = "=" onclick="manejarBoton(this)">=</button>
+            <button class = "botonesB" value = "C" onclick="manejarBoton(this)">C</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+<!--con MR guardas el numero en la memoria entonces si tocas C (limpia la plntalla) y 
+    luego MR, aparece ese numero que guardaste. Si tocas M+ ese numero se va a agregar 
+    a la memoria entones cuando toques mr va a aparecere la suma de todos los numeros 
+    que agregaste a la memoria. M- resta ese numero de la memoria-->
